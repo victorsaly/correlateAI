@@ -231,10 +231,10 @@
     "sourceUrl": "https://ourworldindata.org/grapher/per-capita-egg-consumption-kilograms-per-year",
     "category": "food",
     "description": "US Egg Consumption per Person (Our World in Data: Egg supply per person).",
-    "dataPoints": 63,
+    "dataPoints": 64,
     "dateRange": {
       "start": 1961,
-      "end": 2023
+      "end": 2024
     }
   },
   {
@@ -359,10 +359,10 @@
     "sourceUrl": "https://ourworldindata.org/grapher/meat-supply-per-person",
     "category": "food",
     "description": "US Meat Consumption per Person (Our World in Data: Per capita consumption of meat).",
-    "dataPoints": 63,
+    "dataPoints": 64,
     "dateRange": {
       "start": 1961,
-      "end": 2023
+      "end": 2024
     }
   },
   {
@@ -387,10 +387,10 @@
     "sourceUrl": "https://ourworldindata.org/grapher/per-capita-milk-consumption",
     "category": "food",
     "description": "US Milk Consumption per Person (Our World in Data: Per capita consumption of milk, excluding butter).",
-    "dataPoints": 63,
+    "dataPoints": 64,
     "dateRange": {
       "start": 1961,
-      "end": 2023
+      "end": 2024
     }
   },
   {
